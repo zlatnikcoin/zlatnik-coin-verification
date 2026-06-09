@@ -1,0 +1,2 @@
+# zlatnik-coin-verification
+CoinMarketCupVerification
